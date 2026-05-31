@@ -1,0 +1,30 @@
+CRC Cards A05 
+
+Playlist System
+
+Henry Petzinger
+IS 303
+
+
+CLASS: Song
+RESPONSIBILITIES                              | COLLABORATORS
+----------------------------------------------|-------------
+Knows its title                               |
+Knows its artist                              |
+Knows its duration (in seconds)               |
+Can check if it is longer than 5 minutes      |
+Can return its duration formatted as min:sec  |
+Can display itself as a formatted string      |
+
+
+
+CLASS: Playlist
+RESPONSIBILITIES                              | COLLABORATORS
+----------------------------------------------|-------------
+Knows its name                                |
+Tracks a list of Song objects                 | Song
+Can add a Song to the list                    | Song
+Can remove a Song from the list by title      | Song
+Can calculate total duration of all songs     | Song
+Can find the Song with the longest duration   | Song
+Can display the full playlist as a string     | Song

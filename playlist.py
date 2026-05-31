@@ -33,7 +33,6 @@ class Song:
         self.artist = artist
         self.duration = duration  # duration in seconds
 
-
     def is_long(self):
         """Return True if the song is longer than 5 minutes (300 seconds)."""
         return self.duration > 300
@@ -96,7 +95,6 @@ class Playlist:
 
 
 # --- Main Flow ---
-
 
 my_playlist = Playlist("Road Trip Mix")
 
